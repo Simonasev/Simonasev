@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Simona Sevcova 👋
 
-<!--
-**Simonasev/Simonasev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Leadership background**  
+Nearly 10 years in managerial roles, including founding and growing a company.
 
-Here are some ideas to get you started:
+**Transitioning into IT**  
+Currently self-studying and building practical, business-focused projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools & Technologies**  
+Java, JavaScript, HTML, CSS
+
+**Explore my work**  
+• [tictactoe](https://github.com/Simonasev/tictactoe) – Java-based game  
+• [Arithmetic-calculator](https://github.com/Simonasev/Arithmetic-calculator) – Java console application  
+• [Mooo](https://github.com/Simonasev/Mooo) – Web redesign for Mooo Bistro (CSS, HTML)  
+• [ShiftPlanner](https://github.com/Simonasev/ShiftPlanner) – Employee shift management tool (Java)
+
+
+**Contact**  
+[LinkedIn](https://www.linkedin.com/in/simona-%C5%A1evcova-a6a1b3380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+) | [Email](simona.sevcova1@gmail.com)
